@@ -16,6 +16,8 @@
 
 ---
 
+Mirror: https://codeberg.org/Conduction/zaakafhandelapp (read-only; work and issues on GitHub)
+
 Zaak Afhandel App (ZAA) brings structured case handling (*zaakafhandeling*) into Nextcloud using Dutch government ZGW (Zaakgericht Werken) terminology and patterns. Case workers manage incoming cases from intake through resolution: assign tasks, exchange messages, log customer interactions, record decisions, and track every status transition — all within Nextcloud.
 
 ## Screenshots
